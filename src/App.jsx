@@ -1,30 +1,19 @@
-import { useState } from 'react'
-import './App.css'
-
-import Header from './components/Header/Header'
+import { Outlet } from 'react-router-dom'
 import Footer from './components/Footer/Footer'
-import HomePage from './pages/homePage/HomePage'
-import RegisterPage from './pages/registerPage/RegisterPage'
+import Header from './components/Header/Header';
+import './App.css'
 
 function App() {
 
-    const [pagina, setPagina] = useState("inicio")
 
     return (
         <div className="app">
 
-            <Header pagina={pagina} mudarPagina={setPagina}/>
-
-            <main>
-                {pagina === "inicio" ? (
-                    <HomePage mudarPagina={setPagina}/>
-                ) : (
-                    <RegisterPage/>
-                )}
-            </main>
-
-            <Footer mudarPagina={setPagina}/>
-
+            <Header/>
+            <div>
+                <Outlet/>
+            </div>
+            <Footer/>
         </div>
     )
 }

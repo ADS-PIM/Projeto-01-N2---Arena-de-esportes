@@ -1,10 +1,11 @@
+import { Link } from 'react-router-dom'
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
 import { faCircle } from '@fortawesome/free-solid-svg-icons'
 import './HomePage.css'
 import ModalidadeCard from '../../components/ModalidadeCard/ModalidadeCard';
 import Diferenciais from '../../components/Diferenciais/Diferenciais';
 
-const HomePage = ({ mudarPagina }) => {
+const HomePage = () => {
 
   const modalidades = [{
     id: 1,
@@ -34,7 +35,7 @@ const HomePage = ({ mudarPagina }) => {
                 <h1>SEU PRÓXIMO <br/> PONTO DE <br/> ENCONTRO.</h1>
                 <p className="banner-descricao">Uma pausa na rotina. Um novo jeito de se mover. Na Arena Brisa, o esporte e as boas conexões se encontram na areia.</p>
 
-                <button className="banner-botao" onClick={() => mudarPagina("cadastro")}> Faça parte da Brisa</button>
+                <Link to="/cadastro" onClick={() => window.scrollTo(0, 0)} className="banner-botao"> Faça parte da Brisa</Link>
             </div>  
         </div>
 
@@ -60,7 +61,7 @@ const HomePage = ({ mudarPagina }) => {
                   nome={modalidade.nome}
                   img={modalidade.img}
                   descricao={modalidade.descricao}
-                  mudarPagina={mudarPagina}/>
+                  />
           ))}
         </div>
         </div>

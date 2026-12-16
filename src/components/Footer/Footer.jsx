@@ -1,13 +1,13 @@
-
+import { Link } from 'react-router-dom'
 import './Footer.css'
 
-const Footer = ({ mudarPagina }) => {
+const Footer = () => {
   return (
     <div className="footer">
 
         <div className="footer-content">
 
-          <a href="/" className="footer-logo-link" aria-label="Arena Brisa - página principal" onClick={(event) => { event.preventDefault(); mudarPagina("inicio"); window.scrollTo(0, 0); }}><img src="/logo.png" alt="Arena Brisa" className="footer-logo" /></a>
+          <Link to="/" onClick={() => window.scrollTo(0, 0)} className="footer-logo-link" aria-label="Arena Brisa - página principal"><img src="/logo.png" alt="Arena Brisa" className="footer-logo"/></Link>
 
           <div className="footer-info">
 
