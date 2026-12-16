@@ -1,0 +1,122 @@
+.clima-page {
+    width: 100%;
+    min-height: 70vh;
+    padding: 50px 5%;
+    background-color: #f5f3ea;
+    color: #153e35;
+    box-sizing: border-box;
+}
+
+.clima-page h1 {
+    font-size: 36px;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.clima-page h2 {
+    font-size: 18px;
+    font-weight: normal;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.clima-content {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.clima-card {
+    flex: 1;
+    min-width: 220px;
+    padding: 35px 20px;
+    background-color: #ffffff;
+    border: 1px solid #153e35;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.clima-card h3 {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.clima-card p {
+    font-size: 36px;
+    font-weight: bold;
+    margin: 0;
+}
+
+.clima-recommendation {
+    width: 100%;
+    padding: 30px;
+    background-color: #153e35;
+    color: #ffffff;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.clima-recommendation h3 {
+    font-size: 22px;
+    color: #dbf57d;
+    margin-bottom: 15px;
+}
+
+.clima-recommendation p {
+    font-size: 17px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+.clima-page > p {
+    text-align: center;
+    font-size: 18px;
+    margin-top: 30px;
+}
+
+/* Responsividade */
+
+@media (max-width: 768px) {
+
+    .clima-page {
+        padding: 30px 5%;
+    }
+
+    .clima-page h1 {
+        font-size: 28px;
+    }
+
+    .clima-page h2 {
+        font-size: 16px;
+    }
+
+    .clima-content {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .clima-card {
+        min-width: 0;
+        padding: 25px 15px;
+    }
+
+    .clima-card p {
+        font-size: 30px;
+    }
+
+    .clima-recommendation {
+        box-sizing: border-box;
+        padding: 25px 15px;
+    }
+
+    .clima-recommendation h3 {
+        font-size: 20px;
+    }
+
+    .clima-recommendation p {
+        font-size: 15px;
+    }
+}
