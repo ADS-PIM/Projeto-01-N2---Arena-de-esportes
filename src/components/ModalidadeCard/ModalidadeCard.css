@@ -31,6 +31,7 @@
     border-radius: 50%;
     font-size: 19px;
     cursor: pointer;
+    text-decoration: none;
 }
 
 .modalidade-botao:hover {

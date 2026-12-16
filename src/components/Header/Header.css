@@ -7,6 +7,9 @@
     align-items: center;
     padding: 20px 5%;
     background-color: #f5f3ea;
+    position: sticky;
+    top: 0;
+    z-index: 100;
 }
 
 .header-logo {
@@ -14,63 +17,6 @@
     height: auto;
 }
 
-.btn-register {
-    min-width: 225px;
-    height: 55px;
-    padding: 12px 25px;
-    background-color: #153e35;
-    color: white;
-    border: none;
-    border-radius: 8px;
-    font-size: 15px;
-    font-weight: bold;
-    cursor: pointer;
-}
-
-.btn-register:hover {
-    background-color: #245c4e;
-}
-
-.btn-goBack {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    background: transparent;
-    border: none;
-    color: #153e35;
-    font-size: 13px;
-    font-weight: 500;
-    cursor: pointer;
-}
-
-.btn-goBack:hover {
-    text-decoration: underline;
-}
-
-@media (max-width: 650px) {
-
-    .header {
-        height: 90px;
-        padding: 15px 5%;
-        gap: 15px;
-    }
-
-    .header-logo {
-        width: 150px;
-    }
-
-    .btn-register {
-        min-width: auto;
-        height: 45px;
-        padding: 10px;
-        font-size: 12px;
-    }
-
-    .btn-goBack {
-        font-size: 12px;
-        gap: 5px;
-    }
-}
 .header-logo-link {
     display: inline-flex;
     flex-shrink: 0;
@@ -80,4 +26,75 @@
 .header-logo-link:focus-visible {
     outline: 2px solid #153e35;
     outline-offset: 5px;
+}
+
+.navbar-links {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.navbar-links a {
+    text-decoration: none;
+    color: #153e35;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.navbar-links a:hover {
+    color: #245c4e;
+}
+
+.navbar-links .btn-register {
+    min-width: 225px;
+    height: 55px;
+    padding: 12px 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background-color: #153e35;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.navbar-links .btn-register:hover {
+    background-color: #245c4e;
+    color: white;
+}
+
+@media (max-width: 650px) {
+
+    .header {
+        height: auto;
+        padding: 15px 5%;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .header-logo {
+        width: 150px;
+    }
+
+    .navbar-links {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .navbar-links a {
+        font-size: 12px;
+    }
+
+    .navbar-links .btn-register {
+        min-width: auto;
+        height: 45px;
+        padding: 10px;
+        font-size: 12px;
+    }
 }

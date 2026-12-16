@@ -77,6 +77,8 @@
 }
 
 .banner-botao {
+    display: inline-block;
+    text-decoration: none;
     padding: 15px 25px;
     background-color: #dbf57d;
     color: #153e35;

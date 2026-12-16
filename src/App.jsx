@@ -10,7 +10,7 @@ function App() {
         <div className="app">
 
             <Header/>
-            <div>
+            <div className="app-content">
                 <Outlet/>
             </div>
             <Footer/>
