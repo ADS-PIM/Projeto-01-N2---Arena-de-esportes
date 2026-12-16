@@ -1,10 +1,52 @@
 .clima-page {
     width: 100%;
     min-height: 70vh;
-    padding: 50px 5%;
+    padding: 0 5% 50px;
     background-color: #f5f3ea;
     color: #153e35;
     box-sizing: border-box;
+}
+
+.clima-banner {
+    width: 100vw;
+    min-height: 210px;
+    margin-left: calc(50% - 50vw);
+    margin-right: 0;
+    padding: 35px 5% 25px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-color: #153e35;
+    color: #ffffff;
+}
+
+.clima-page .clima-banner h1 {
+    font-size: 28px;
+    line-height: 1.2;
+    margin: 0 0 10px;
+    text-align: left;
+    font-family: Impact, "Arial Narrow", sans-serif;
+    font-weight: normal;
+}
+
+.clima-banner p {
+    max-width: 520px;
+    margin: 0 0 12px;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.clima-location {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+}
+
+.clima-location svg {
+    width: 11px;
+    height: 11px;
 }
 
 .clima-page h1 {
@@ -22,21 +64,75 @@
 
 .clima-content {
     max-width: 1100px;
-    margin: 0 auto;
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 25px;
+    margin: 12px auto 0;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px 16px;
 }
 
-.clima-card {
-    flex: 1;
-    min-width: 220px;
-    padding: 35px 20px;
-    background-color: #ffffff;
-    border: 1px solid #153e35;
-    border-radius: 12px;
+.clima-introducao {
+    max-width: 1100px;
+    margin: 28px auto 0;
+}
+
+.clima-introducao h2 {
+    margin: 0 0 8px;
+    color: #153e35;
+    font-size: 20px;
+    font-weight: 600;
+    text-align: left;
+}
+
+.clima-introducao p {
+    margin: 0;
+    color: #777b77;
+    font-size: 13px;
+}
+
+.clima-status {
+    width: 100%;
     text-align: center;
+    font-size: 16px;
+}
+
+.info {
+    min-width: 0;
+    min-height: 150px;
+    box-sizing: border-box;
+    padding: 12px;
+    background-color: #fffefa;
+    border: 1px solid #deded3;
+    border-radius: 8px;
+    text-align: left;
+}
+
+.info > svg {
+    width: 30px;
+    height: 30px;
+    padding: 9px;
+    color: #42685b;
+    background-color: #e9eee2;
+    border-radius: 8px;
+}
+
+.info > p {
+    margin-top: 12px;
+    color: #777b77;
+    font-size: 12px;
+}
+
+.info h2 {
+    margin: 12px 0 0;
+    color: #153e35;
+    font-size: 18px;
+    font-weight: 600;
+    text-align: left;
+}
+
+.info .info-description {
+    margin-top: 12px;
+    color: #777b77;
+    font-size: 11px;
 }
 
 .clima-card h3 {
@@ -50,24 +146,48 @@
     margin: 0;
 }
 
-.clima-recommendation {
+.clima-recomendacao {
+    max-width: 1100px;
+    margin: 16px auto 0;
+    box-sizing: border-box;
     width: 100%;
-    padding: 30px;
-    background-color: #153e35;
+    padding: 18px 20px 20px;
+    background-color: #1f4b45;
     color: #ffffff;
-    border-radius: 12px;
-    text-align: center;
+    border-radius: 8px;
+    text-align: left;
 }
 
-.clima-recommendation h3 {
-    font-size: 22px;
+.clima-recomendacao-label {
+    display: block;
+    color: #8fcfc0;
+    font-size: 11px;
+    margin-bottom: 14px;
+    padding-left: 36px;
+}
+
+.clima-recomendacao-conteudo {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.clima-recomendacao-conteudo > svg {
+    width: 24px;
+    height: 24px;
     color: #dbf57d;
-    margin-bottom: 15px;
+    flex-shrink: 0;
 }
 
-.clima-recommendation p {
-    font-size: 17px;
-    line-height: 1.6;
+.clima-recomendacao h3 {
+    font-size: 18px;
+    color: #ffffff;
+    margin: 0 0 10px;
+}
+
+.clima-recomendacao p {
+    font-size: 14px;
+    line-height: 1.4;
     margin: 0;
 }
 
@@ -85,6 +205,16 @@
         padding: 30px 5%;
     }
 
+    .clima-banner {
+        min-height: 180px;
+        margin: -30px 0 0 calc(50% - 50vw);
+        padding: 28px 5%;
+    }
+
+    .clima-page .clima-banner h1 {
+        font-size: 24px;
+    }
+
     .clima-page h1 {
         font-size: 28px;
     }
@@ -94,29 +224,29 @@
     }
 
     .clima-content {
-        flex-direction: column;
+        grid-template-columns: 1fr;
         gap: 15px;
     }
 
-    .clima-card {
+    .clima-introducao {
+        margin-top: 24px;
+    }
+
+    .info {
         min-width: 0;
-        padding: 25px 15px;
+        padding: 12px;
     }
 
-    .clima-card p {
-        font-size: 30px;
-    }
-
-    .clima-recommendation {
+    .clima-recomendacao {
         box-sizing: border-box;
         padding: 25px 15px;
     }
 
-    .clima-recommendation h3 {
+    .clima-recomendacao h3 {
         font-size: 20px;
     }
 
-    .clima-recommendation p {
+    .clima-recomendacao p {
         font-size: 15px;
     }
 }
